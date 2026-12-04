@@ -13,4 +13,4 @@ Dumped And Updated offsets for **Rob Run**, maintained Also :).
 - **Game Version:** Latest
 - **Architecture:** x64
 - **File Format:** `.cs`
-- **Last Updated:** 1 December 2026
+- **Last Updated:** 4 December 2026
